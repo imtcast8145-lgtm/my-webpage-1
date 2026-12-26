@@ -31663,3 +31663,72 @@
 [2026-12-26 00:46:26] 히스토리 로드: 504건 (신규 수집 2건과 합산)
 [2026-12-26 00:46:37] 최종 수집 100건(핵심 36건, PP 100건) (수집 총 506건 -> 중복제거 506건 -> 유사기사묶음 상한적용 전 481건 -> 적용 후 479건, 묶음 370개, 히스토리저장 479건)
 [2026-12-26 00:46:37] 리포트 생성 완료: /home/runner/work/my-webpage-1/my-webpage-1/index.html
+[2026-12-26 09:15:41] RSS 수집: 전자신문 -> 1건 매칭
+[2026-12-26 09:15:43] RSS 수집: 미디어스 -> 40건 매칭
+[2026-12-26 09:15:44] RSS 수집: 미디어오늘 -> 24건 매칭
+[2026-12-26 09:15:45] 네이버 검색 실패: 'IPTV' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:15:47] 네이버 검색 실패: '유료방송' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:15:48] 네이버 검색 실패: 'SO 케이블방송' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:15:49] 네이버 검색 실패: '케이블방송' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:15:50] 네이버 검색 실패: '종합유선방송' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:15:51] 네이버 검색 실패: 'IPTV 가입자' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:15:52] 네이버 검색 실패: '유료방송 재송신' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:15:53] 네이버 검색 실패: '프로그램사용료' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:15:54] 네이버 검색 실패: '채널평가' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:15:55] 네이버 검색 실패: '채널퇴출' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:15:56] 네이버 검색 실패: '대가산정안' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:15:57] 네이버 검색 실패: '유료방송 실적' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:15:58] 네이버 검색 실패: '스카이라이프' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:15:59] 네이버 검색 실패: '헬로비전' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:16:00] 네이버 검색 실패: '딜라이브' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:16:01] 네이버 검색 실패: '미디어 업계' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:16:02] 네이버 검색 실패: '방송사' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:16:03] 네이버 검색 실패: '콘텐츠 업계' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:16:04] 네이버 검색 실패: 'OTT' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:16:05] 네이버 검색 실패: '넷플릭스' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:16:06] 네이버 검색 실패: '방송 프로그램' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:16:07] 네이버 검색 실패: '시청률' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:16:08] 네이버 검색 실패: '엔터테인먼트' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:16:09] 네이버 검색 실패: '웨이브 티빙' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:16:10] 네이버 검색 실패: '왓챠 디즈니플러스' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:16:11] 네이버 검색 실패: '쿠팡플레이' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:16:12] 네이버 검색 실패: '망사용료' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:16:13] 네이버 검색 실패: '합산규제' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:16:14] 네이버 검색 실패: '인수합병 M&A' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:16:14] 네이버 검색 실패: '외주제작' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:16:15] 네이버 검색 실패: 'K콘텐츠' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:16:16] 네이버 검색 실패: '방송광고' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:16:17] 네이버 검색 실패: '홈쇼핑' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:16:18] 네이버 검색 실패: '유튜브 크리에이터' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:16:19] 네이버 검색 실패: 'KT' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:16:20] 네이버 검색 실패: 'SK브로드밴드' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:16:21] 네이버 검색 실패: 'LG유플러스 방송' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:16:22] 네이버 검색 실패: 'MBC' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:16:23] 네이버 검색 실패: 'KBS' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:16:24] 네이버 검색 실패: 'SBS' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:16:25] 네이버 검색 실패: 'JTBC' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:16:26] 네이버 검색 실패: 'PP협의회' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:16:26] 네이버 검색 실패: 'MPP 채널' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:16:27] 네이버 검색 실패: '콘텐츠 사용료 협상' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:16:28] 네이버 검색 실패: '중복편성' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:16:29] 네이버 검색 실패: 'tvN' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:16:30] 네이버 검색 실패: 'CJ ENM 채널' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:16:31] 네이버 검색 실패: '드라마 제작발표' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:16:32] 네이버 검색 실패: '예능 신작' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:16:33] 네이버 검색 실패: '오리지널 콘텐츠 제작' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:16:34] 네이버 검색 실패: '편성 확정' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:16:35] 네이버 검색 실패: '한국방송채널진흥협회' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:16:36] 네이버 검색 실패: '한국방송채널사용사업협회' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:16:37] 네이버 검색 실패: '한국케이블TV방송협회' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:16:38] 네이버 검색 실패: '한국IPTV방송협회' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:16:39] 네이버 검색 실패: '방송미디어통신위원회' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:16:39] 네이버 검색 실패: '방송법 개정' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:16:40] 네이버 검색 실패: '방송분쟁조정' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:16:41] 네이버 검색 실패: 'PP 채널종료' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:16:42] 네이버 검색 실패: '방송 송출 가처분' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:16:43] 네이버 검색 실패: 'SO 재허가' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:16:44] 네이버 검색 실패: 'IPTV 재승인' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:16:45] 네이버 검색 실패: '인터넷멀티미디어방송사업법' - Response status code does not indicate success: 403 (Forbidden).
+[2026-12-26 09:16:46] 히스토리 로드: 478건 (신규 수집 1건과 합산)
+[2026-12-26 09:16:54] 최종 수집 100건(핵심 36건, PP 100건) (수집 총 479건 -> 중복제거 479건 -> 유사기사묶음 상한적용 전 473건 -> 적용 후 473건, 묶음 366개, 히스토리저장 473건)
+[2026-12-26 09:16:54] 리포트 생성 완료: /home/runner/work/my-webpage-1/my-webpage-1/index.html
